@@ -15,7 +15,7 @@ Welcome to the SEPARE-WORLD-ITEMS wiki!
 
 ## Dev Versions, BETA, ALPHA.
 
-[Donwload / Dev-vERSION (1.2.19-DEV-112)](https://github.com/HappyRogelio7/SEPARE-WORLD-ITEMS/blob/master/SepareWorldItems-Downloads/Dev-Version/SepareWorldItems-1.2.19-DEV-112.jar)
+[Donwload / Dev-VERSION (1.2.19-DEV-112)](https://github.com/HappyRogelio7/SEPARE-WORLD-ITEMS/blob/master/SepareWorldItems-Downloads/Dev-Version/SepareWorldItems-1.2.19-DEV-112.jar)
 
 [Donwload / ALPHA Bypass Option (V8) (1.2.19-DEV-112)](https://github.com/HappyRogelio7/SEPARE-WORLD-ITEMS/blob/master/SepareWorldItems-Downloads/Dev-Version/SepareWorldItems-1.2.19-DEV-112.jar)
 
@@ -24,6 +24,7 @@ Welcome to the SEPARE-WORLD-ITEMS wiki!
 ## version Support
 
 > Lasted Upadate:
+- Currently Bukkit base is not used, Spigot or other versions are used.
 
 | Version Minecraft | Spigot | Paper | Purpur | MoHist |
 | -------------- | ------ | ----- | ------ | ------- |
