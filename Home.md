@@ -21,12 +21,12 @@ Welcome to the SEPARE-WORLD-ITEMS wiki!
 
 ---
 
-## version Support
+## Version Support
 
-> Lasted Upadate:
+> Lasted Update:
 - Currently Bukkit base is not used, Spigot or other versions are used.
 
-| Version Minecraft | Spigot | Paper | Purpur | MoHist |
+| Minecraft Version | Spigot | Paper | Purpur | MoHist |
 | -------------- | ------ | ----- | ------ | ------- |
 | 1.19 > 1.19.2 | ✅ | ✅ | ✅ | ❔ Not Full testing 1.19.2 Dev [Important: Mohist 1.19.2 is still experimental and the plugin compatibility is very close to 0%. If you plan to use it for production, please wait for it to be stable.] |
 | 1.18 > 1.18.2 | ✅ | ✅ | ✅(1.18.2) | ✅ (1.18.2) |
