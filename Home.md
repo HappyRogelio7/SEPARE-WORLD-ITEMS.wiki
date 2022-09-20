@@ -25,15 +25,23 @@ Welcome to the SEPARE-WORLD-ITEMS wiki!
 
 > Lasted Upadate:
 
-| ----- | ----- | ----- | ----- |
-| Version Minecraft | Spigot | Paper | Purpur | ModHist |
+| Version Minecraft | Spigot | Paper | Purpur | MoHist |
 | -------------- | ------ | ----- | ------ | ------- |
-| 1.19 > 1.19.2 | ------ | ----- | ------ | ------- |
-| 1.18 > 1.18.2 | ------ | ----- | ------ | ------- |
-| -------------- | ------ | ----- | ------ | ------- |
-| -------------- | ------ | ----- | ------ | ------- |
-| -------------- | ------ | ----- | ------ | ------- |
-| -------------- | ------ | ----- | ------ | ------- |
-| -------------- | ------ | ----- | ------ | ------- |
-| -------------- | ------ | ----- | ------ | ------- |
+| 1.19 > 1.19.2 | ✅ | ✅ | ✅ | ✅ Not Full testing 1.19.2 Dev [Important: Mohist 1.19.2 is still experimental and the plugin compatibility is very close to 0%. If you plan to use it for production, please wait for it to be stable.] |
+| 1.18 > 1.18.2 | ✅ | ✅ | ✅(1.18.2) | ✅ (1.18.2) |
+| 1.17 > 1.17.1 | ✅ | ✅ | ✅ | Does not exist for this version. |
+| 1.16.5 | ✅ | ✅ | ✅ | ✅ |
+| 1.16 > 1.16.4 | No Testing | No Testing | No Testing | No Testing |
+| 1.15 > 1.15.2 | No Testing | No Testing | No Testing | No Testing |
+| 1.14 > 1.14.4 | No Testing | No Testing | No Testing | No Testing |
+| 1.13 > 1.13.2 | No Testing | No Testing | No Testing | No Testing |
+| 1.12.2 | ✅ | No Testing | Does not exist for this version. | No Testing |
+| 1.12 > 1.12.1 | No Testing | No Testing | Does not exist for this version. | Does not exist for this version. |
+| 1.11 > 1.11.2 | No Testing | No Testing | Does not exist for this version. | Does not exist for this version. |
+| 1.10 > 1.10.2 | No Testing | No Testing | Does not exist for this version. | Does not exist for this version. |
+| 1.9 > 1.9.4 | No Testing | No Testing | Does not exist for this version. | Does not exist for this version. |
+| 1.8.8 > 1.8.9 | No Testing | :x:| Does not exist for this version. | Does not exist for this version. |
+| 1.8 > 1.8.7 | :x: | :x: | Does not exist for this version. | Does not exist for this version. |
+| 1.7 > 1.7.10 | :x: | :x: | Does not exist for this version. | Does not exist for this version. |
+| < 1.7 < | :x: | :x: | Does not exist for this version. | Does not exist for this version. |
 
