@@ -15,9 +15,9 @@ Welcome to the SEPARE-WORLD-ITEMS wiki!
 
 ## Dev Versions, BETA, ALPHA.
 
-[Donwload / Dev-VERSION (1.2.19-DEV-112)](https://github.com/HappyRogelio7/SEPARE-WORLD-ITEMS/blob/master/SepareWorldItems-Downloads/Dev-Version/SepareWorldItems-1.2.19-DEV-112.jar)
+[Donwload / Dev-VERSION (1.2.19-DEV-116)](https://github.com/HappyRogelio7/SEPARE-WORLD-ITEMS/blob/master/SepareWorldItems-Downloads/Dev-Version/SepareWorldItems-1.2.19-DEV-116.jar)
 
-[Donwload / ALPHA Bypass Option (V8) (1.2.19-DEV-112)](https://github.com/HappyRogelio7/SEPARE-WORLD-ITEMS/blob/master/SepareWorldItems-Downloads/Dev-Version/SepareWorldItems-1.2.19-DEV-112.jar)
+[Donwload / FINAL ALPHA Bypass Option (V9) (1.2.19-DEV-116)](https://github.com/HappyRogelio7/SEPARE-WORLD-ITEMS/blob/master/SepareWorldItems-Downloads/Dev-Version/SepareWorldItems-1.2.19-DEV-116.jar)
 
 ---
 
