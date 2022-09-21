@@ -36,7 +36,7 @@ Welcome to the SEPARE-WORLD-ITEMS wiki!
 | 1.15 > 1.15.2 | ❔ No Testing | ❔ No Testing | ❔ No Testing | Does not exist for this version. |
 | 1.14 > 1.14.4 | ❔ No Testing | ❔ No Testing | ❔ No Testing | Does not exist for this version. |
 | 1.13 > 1.13.2 | ❔ No Testing | ❔ No Testing | ❔ No Testing | Does not exist for this version. |
-| 1.12.2 | ✅ | No Testing | Does not exist for this version. | ❔ No Testing |
+| 1.12.2 | ✅ | ❔ No Testing | Does not exist for this version. | ❔ No Testing |
 | 1.12 > 1.12.1 | ❔ No Testing | ❔ No Testing | Does not exist for this version. | Does not exist for this version. |
 | 1.11 > 1.11.2 | ❔ No Testing | ❔ No Testing | Does not exist for this version. | Does not exist for this version. |
 | 1.10 > 1.10.2 | ❔ No Testing | ❔ No Testing | Does not exist for this version. | Does not exist for this version. |
