@@ -7,9 +7,7 @@ Welcome to the SEPARE-WORLD-ITEMS wiki!
 
 ## Download
 
-[Donwload / 1.17-1.19 Version Java 17](https://github.com/HappyRogelio7/SEPARE-WORLD-ITEMS/blob/master/SepareWorldItems-Downloads/Updates/SepareWorldItems-1.2.18.jar)
-
-[Donwload / 1.8-1.16 Version java 11](https://github.com/HappyRogelio7/SEPARE-WORLD-ITEMS/blob/master/SepareWorldItems-Downloads/Updates/SepareWorldItems-1.2.18-Legacy.jar)
+[Donwload 1.2.19 / Minecraft Version Support 1.8.8 - 1.19.2 ](https://github.com/HappyRogelio7/SEPARE-WORLD-ITEMS/blob/master/SepareWorldItems-Downloads/Updates/SepareWorldItems-1.2.19.jar)
 
 ---
 
@@ -45,4 +43,12 @@ Welcome to the SEPARE-WORLD-ITEMS wiki!
 | 1.8 > 1.8.7 | :x: | :x: | Does not exist for this version. | Does not exist for this version. |
 | 1.7 > 1.7.10 | :x: | :x: | Does not exist for this version. | :x: Deprecated Version 1.7.10 [Mohist 1.7.10 is deprecated, its usage is not recommended, and we do not provide support for it.] |
 | < 1.7 < | :x: | :x: | Does not exist for this version. | Does not exist for this version. |
+
+---
+
+## Download Legacy
+
+[Donwload / 1.17-1.19 Version Java 17](https://github.com/HappyRogelio7/SEPARE-WORLD-ITEMS/blob/master/SepareWorldItems-Downloads/Updates/SepareWorldItems-1.2.18.jar)
+
+[Donwload / 1.8-1.16 Version java 11](https://github.com/HappyRogelio7/SEPARE-WORLD-ITEMS/blob/master/SepareWorldItems-Downloads/Updates/SepareWorldItems-1.2.18-Legacy.jar)
 
