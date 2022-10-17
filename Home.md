@@ -43,7 +43,7 @@ Translated plugin here: https://crowdin.com/project/separe-world-items
 | 1.11 > 1.11.2 | ❔ No Testing | ❔ No Testing | Does not exist for this version. | Does not exist for this version. |
 | 1.10 > 1.10.2 | ❔ No Testing | ❔ No Testing | Does not exist for this version. | Does not exist for this version. |
 | 1.9 > 1.9.4 | ❔ No Testing | ❔ No Testing | Does not exist for this version. | Does not exist for this version. |
-| 1.8.8 > 1.8.9 | ❔ No Testing | :x: | Does not exist for this version. | Does not exist for this version. |
+| 1.8.8 > 1.8.9 | ❔ No Testing | ❔ No Testing | Does not exist for this version. | Does not exist for this version. |
 | 1.8 > 1.8.7 | :x: | :x: | Does not exist for this version. | Does not exist for this version. |
 | 1.7 > 1.7.10 | :x: | :x: | Does not exist for this version. | :x: Deprecated Version 1.7.10 [Mohist 1.7.10 is deprecated, its usage is not recommended, and we do not provide support for it.] |
 | < 1.7 < | :x: | :x: | Does not exist for this version. | Does not exist for this version. |
