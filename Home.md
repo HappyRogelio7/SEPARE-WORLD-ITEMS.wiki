@@ -11,15 +11,15 @@ Translated plugin here: https://crowdin.com/project/separe-world-items
 
 ## Download
 
-[Donwload 1.2.19 / Minecraft Version Support 1.8.8 - 1.19.2 ](https://github.com/HappyRogelio7/SEPARE-WORLD-ITEMS/blob/master/SepareWorldItems-Downloads/Updates/SepareWorldItems-1.2.19.jar)
+[Download 1.2.19 / Minecraft Version Support 1.8.8 - 1.19.2 ](https://github.com/HappyRogelio7/SEPARE-WORLD-ITEMS/blob/master/SepareWorldItems-Downloads/Updates/SepareWorldItems-1.2.19.jar)
 
 ---
 
 ## Dev Versions, BETA, ALPHA.
 
-[Donwload / Dev-VERSION (1.2.19-DEV-117)](https://github.com/HappyRogelio7/SEPARE-WORLD-ITEMS/blob/master/SepareWorldItems-Downloads/Dev-Version/SepareWorldItems-1.2.19-DEV-117.jar)
+[Download / Dev-VERSION (1.2.19-DEV-117)](https://github.com/HappyRogelio7/SEPARE-WORLD-ITEMS/blob/master/SepareWorldItems-Downloads/Dev-Version/SepareWorldItems-1.2.19-DEV-117.jar)
 
-[Donwload / FINAL ALPHA Bypass Option (V10) (1.2.19-DEV-117)](https://github.com/HappyRogelio7/SEPARE-WORLD-ITEMS/blob/master/SepareWorldItems-Downloads/Dev-Version/SepareWorldItems-1.2.19-DEV-117.jar)
+[Download / FINAL ALPHA Bypass Option (V10) (1.2.19-DEV-117)](https://github.com/HappyRogelio7/SEPARE-WORLD-ITEMS/blob/master/SepareWorldItems-Downloads/Dev-Version/SepareWorldItems-1.2.19-DEV-117.jar)
 
 ---
 
@@ -52,7 +52,7 @@ Translated plugin here: https://crowdin.com/project/separe-world-items
 
 ## Download Legacy
 
-[Donwload / 1.17-1.19 Version Java 17](https://github.com/HappyRogelio7/SEPARE-WORLD-ITEMS/blob/master/SepareWorldItems-Downloads/Updates/SepareWorldItems-1.2.18.jar)
+[Download / 1.17-1.19 Version Java 17](https://github.com/HappyRogelio7/SEPARE-WORLD-ITEMS/blob/master/SepareWorldItems-Downloads/Updates/SepareWorldItems-1.2.18.jar)
 
-[Donwload / 1.8-1.16 Version java 11](https://github.com/HappyRogelio7/SEPARE-WORLD-ITEMS/blob/master/SepareWorldItems-Downloads/Updates/SepareWorldItems-1.2.18-Legacy.jar)
+[Dowlnoad / 1.8-1.16 Version java 11](https://github.com/HappyRogelio7/SEPARE-WORLD-ITEMS/blob/master/SepareWorldItems-Downloads/Updates/SepareWorldItems-1.2.18-Legacy.jar)
 
