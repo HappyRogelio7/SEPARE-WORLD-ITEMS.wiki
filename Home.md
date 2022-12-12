@@ -13,11 +13,15 @@ Translated plugin here: https://crowdin.com/project/separe-world-items
 
 [Download 1.2.19 / Minecraft Version Support 1.8.8 - 1.19.2 ](https://github.com/HappyRogelio7/SEPARE-WORLD-ITEMS/blob/master/SepareWorldItems-Downloads/Updates/SepareWorldItems-1.2.19.jar)
 
+[Download / Dev Support 1.19.3 (1.2.20-DEV-100)](https://github.com/HappyRogelio7/SEPARE-WORLD-ITEMS/blob/master/SepareWorldItems-Downloads/Dev-Version/SepareWorldItems-1.2.20-DEV-100.jar)
+
 ---
 
 ## Dev Versions, BETA, ALPHA.
 
-[Download / Dev-VERSION (1.2.19-DEV-117)](https://github.com/HappyRogelio7/SEPARE-WORLD-ITEMS/blob/master/SepareWorldItems-Downloads/Dev-Version/SepareWorldItems-1.2.19-DEV-117.jar)
+[Download / Dev Support 1.19.3 (1.2.20-DEV-100)](https://github.com/HappyRogelio7/SEPARE-WORLD-ITEMS/blob/master/SepareWorldItems-Downloads/Dev-Version/SepareWorldItems-1.2.20-DEV-100.jar)
+
+[Download / Dev-VERSION (1.2.20-DEV-100)](https://github.com/HappyRogelio7/SEPARE-WORLD-ITEMS/blob/master/SepareWorldItems-Downloads/Dev-Version/SepareWorldItems-1.2.20-DEV-100.jar)
 
 [Download / FINAL ALPHA Bypass Option (V10) (1.2.19-DEV-117)](https://github.com/HappyRogelio7/SEPARE-WORLD-ITEMS/blob/master/SepareWorldItems-Downloads/Dev-Version/SepareWorldItems-1.2.19-DEV-117.jar)
 
@@ -25,11 +29,19 @@ Translated plugin here: https://crowdin.com/project/separe-world-items
 
 ## Version Support
 
+> Lasted DEV (1.2.20-DEV-100) Update:
+- Currently Bukkit base is not used, Spigot or other versions are used.
+
+| Minecraft Version | Spigot | Paper | Purpur | MoHist |
+| -------------- | ------ | ----- | ------ | ------- |
+| 1.19.3 | ✅ | ✅ | ✅ | ❔ Not Testing |
+
 > Lasted Update:
 - Currently Bukkit base is not used, Spigot or other versions are used.
 
 | Minecraft Version | Spigot | Paper | Purpur | MoHist |
 | -------------- | ------ | ----- | ------ | ------- |
+| 1.19.3 | ❔ Not Full Testing | ❔ Not Full Testing | ❔ Not Full Testing | ❔ Not Full Testing |
 | 1.19 > 1.19.2 | ✅ | ✅ | ✅ | ❔ Not Full testing 1.19.2 Dev [Important: Mohist 1.19.2 is still experimental and the plugin compatibility is very close to 0%. If you plan to use it for production, please wait for it to be stable.] |
 | 1.18 > 1.18.2 | ✅ | ✅ | ✅(1.18.2) | ✅ (1.18.2) |
 | 1.17 > 1.17.1 | ✅ | ✅ | ✅ | Does not exist for this version. |
