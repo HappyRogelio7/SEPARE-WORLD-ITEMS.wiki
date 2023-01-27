@@ -42,8 +42,8 @@ Translated plugin here: https://crowdin.com/project/separe-world-items
 | Minecraft Version | Spigot | Paper | Purpur | MoHist |
 | -------------- | ------ | ----- | ------ | ------- |
 | 1.19.3 | ❔ Not Full Testing | ❔ Not Full Testing | ❔ Not Full Testing | ❔ Not Full Testing |
-| 1.19 > 1.19.2 | ✅ | ✅ | ✅ | ❔ Not Full testing 1.19.2 Dev [Important: Mohist 1.19.2 is still experimental and the plugin compatibility is very close to 0%. If you plan to use it for production, please wait for it to be stable.] |
-| 1.18 > 1.18.2 | ✅ | ✅ | ✅(1.18.2) | ✅ (1.18.2) |
+| 1.19 > 1.19.2 | ✅ | ✅ | ✅ | Does not exist for this version. |
+| 1.18 > 1.18.2 | ✅ | ✅ | ✅(1.18.2) | Does not exist for this version. |
 | 1.17 > 1.17.1 | ✅ | ✅ | ✅ | Does not exist for this version. |
 | 1.16.5 | ✅ | ✅ | ✅ | ✅ |
 | 1.16 > 1.16.4 | ❔ No Testing | ❔ No Testing | ❔ No Testing | Does not exist for this version. |
