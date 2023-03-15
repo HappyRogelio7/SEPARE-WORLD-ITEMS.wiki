@@ -13,13 +13,11 @@ Translated plugin here: https://crowdin.com/project/separe-world-items
 
 [Download 1.2.19 / Minecraft Version Support 1.8.8 - 1.19.2 ](https://github.com/HappyRogelio7/SEPARE-WORLD-ITEMS/blob/master/SepareWorldItems-Downloads/Updates/SepareWorldItems-1.2.19.jar)
 
-[Download / Dev Support 1.19.3 (1.2.20-DEV-100)](https://github.com/HappyRogelio7/SEPARE-WORLD-ITEMS/blob/master/SepareWorldItems-Downloads/Dev-Version/SepareWorldItems-1.2.20-DEV-100.jar)
+[Download / Dev Support 1.19.4 (1.2.20-DEV-101)](https://github.com/HappyRogelio7/SEPARE-WORLD-ITEMS/blob/master/SepareWorldItems-Downloads/Dev-Version/SepareWorldItems-1.2.20-DEV-101.jar)
 
 ---
 
 ## Dev Versions, BETA, ALPHA.
-
-[Download / Dev Support 1.19.3 (1.2.20-DEV-100)](https://github.com/HappyRogelio7/SEPARE-WORLD-ITEMS/blob/master/SepareWorldItems-Downloads/Dev-Version/SepareWorldItems-1.2.20-DEV-100.jar)
 
 [Download / Dev-VERSION (1.2.20-DEV-100)](https://github.com/HappyRogelio7/SEPARE-WORLD-ITEMS/blob/master/SepareWorldItems-Downloads/Dev-Version/SepareWorldItems-1.2.20-DEV-100.jar)
 
@@ -34,6 +32,7 @@ Translated plugin here: https://crowdin.com/project/separe-world-items
 
 | Minecraft Version | Spigot | Paper | Purpur | MoHist |
 | -------------- | ------ | ----- | ------ | ------- |
+| 1.19.4 | ✅ | ✅ | ✅ | ❔ Not Testing |
 | 1.19.3 | ✅ | ✅ | ✅ | ❔ Not Testing |
 
 > Lasted Update:
@@ -41,7 +40,8 @@ Translated plugin here: https://crowdin.com/project/separe-world-items
 
 | Minecraft Version | Spigot | Paper | Purpur | MoHist |
 | -------------- | ------ | ----- | ------ | ------- |
-| 1.19.3 | ❔ Not Full Testing | ❔ Not Full Testing | ❔ Not Full Testing | ❔ Not Full Testing |
+| 1.19.4 | ✅ | ❔ Not Full Testing | ❔ Not Full Testing | ❔ Not Full Testing |
+| 1.19.3 | ✅ | ✅ | ✅ | ❔ Not Full Testing |
 | 1.19 > 1.19.2 | ✅ | ✅ | ✅ | Does not exist for this version. |
 | 1.18 > 1.18.2 | ✅ | ✅ | ✅(1.18.2) | Does not exist for this version. |
 | 1.17 > 1.17.1 | ✅ | ✅ | ✅ | Does not exist for this version. |
