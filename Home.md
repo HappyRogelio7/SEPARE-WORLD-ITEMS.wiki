@@ -1,8 +1,5 @@
 Welcome to the SEPARE-WORLD-ITEMS wiki!
 
-### Author's note: 
-**As of Version 1.2.19, there will only be one version of the plugin which will be compatible with any version from 1.16 to 1.19.2 without errors, it should also work perfectly on 1.12.2 servers. Not sure if it will work 100% on 1.8.8**
-
 ## Language Translated:
 
 Translated plugin here: https://crowdin.com/project/separe-world-items
