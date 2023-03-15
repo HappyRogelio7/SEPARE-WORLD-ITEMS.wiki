@@ -27,12 +27,12 @@ Translated plugin here: https://crowdin.com/project/separe-world-items
 
 ## Version Support
 
-> Lasted DEV (1.2.20-DEV-100) Update:
+> Lasted DEV (1.2.20-DEV-101) Update:
 - Currently Bukkit base is not used, Spigot or other versions are used.
 
 | Minecraft Version | Spigot | Paper | Purpur | MoHist |
 | -------------- | ------ | ----- | ------ | ------- |
-| 1.19.4 | ✅ | ✅ | ✅ | ❔ Not Testing |
+| 1.19.4 | ✅ | ❔ Not Testing | ❔ Not Testing | ❔ Not Testing |
 | 1.19.3 | ✅ | ✅ | ✅ | ❔ Not Testing |
 
 > Lasted Update:
