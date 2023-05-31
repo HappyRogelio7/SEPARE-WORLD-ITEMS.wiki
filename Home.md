@@ -18,7 +18,7 @@ Translated plugin here: https://crowdin.com/project/separe-world-items
 
 [Download / Dev Support 1.19.4 (1.2.20-DEV-101)](https://github.com/HappyRogelio7/SEPARE-WORLD-ITEMS/blob/master/SepareWorldItems-Downloads/Dev-Version/SepareWorldItems-1.2.20-DEV-101.jar)
 
-[Download / Dev-VERSION (1.2.20-DEV-100)](https://github.com/HappyRogelio7/SEPARE-WORLD-ITEMS/blob/master/SepareWorldItems-Downloads/Dev-Version/SepareWorldItems-1.2.20-DEV-100.jar)
+[Download / Dev-VERSION (1.2.20-DEV-101)](https://github.com/HappyRogelio7/SEPARE-WORLD-ITEMS/blob/master/SepareWorldItems-Downloads/Dev-Version/SepareWorldItems-1.2.20-DEV-101.jar)
 
 [Download / FINAL ALPHA Bypass Option (V10) (1.2.19-DEV-117)](https://github.com/HappyRogelio7/SEPARE-WORLD-ITEMS/tree/master/SepareWorldItems-Downloads/Dev-Version/Version%201.2.19-DEVS/SepareWorldItems-1.2.19-DEV-117.jar)
 
