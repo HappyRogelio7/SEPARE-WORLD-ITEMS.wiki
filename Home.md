@@ -8,7 +8,7 @@ Translated plugin here: https://crowdin.com/project/separe-world-items
 
 ## Download
 
-[Download 1.2.20 / Minecraft Version Support 1.8.8 - 1.20 ](https://github.com/HappyRogelio7/SEPARE-WORLD-ITEMS/blob/master/SepareWorldItems-Downloads/Updates/SepareWorldItems-1.2.20.jar)
+[Download 1.2.20 / Minecraft Version Support 1.8.8 - 1.20.1 ](https://github.com/HappyRogelio7/SEPARE-WORLD-ITEMS/blob/master/SepareWorldItems-Downloads/Updates/SepareWorldItems-1.2.20.jar)
 
 ---
 
@@ -27,15 +27,16 @@ Translated plugin here: https://crowdin.com/project/separe-world-items
 
 | Minecraft Version | Spigot | Paper | Purpur |
 | -------------- | ------ | ----- | ------ |
-| 1.20 | ✅ | ❔ Not Testing | ❔ Not Testing |
+| 1.20.1 | ✅ | ✅ | ✅ |
+| 1.20 | ✅ | ❔ Not Testing | ✅ |
 | 1.19.4 | ✅ | ✅ | ✅ |
-| 1.19.3 | ✅ | ✅ | ✅ |
 
 > Lasted Update:
 - Currently Bukkit base is not used, Spigot or other versions are used.
 
 | Minecraft Version | Spigot | Paper | Purpur |
 | -------------- | ------ | ----- | ------ |
+| 1.20.1 | ✅ | ✅ | ✅ |
 | 1.20 | ✅ | ❔ Not Full Testing | ❔ Not Full Testing |
 | 1.19 > 1.19.4 | ✅ | ✅ | ✅ (1.19.4) |
 | 1.18 > 1.18.2 | ✅ | ✅ | ✅ (1.18.2) |
