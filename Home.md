@@ -1,4 +1,4 @@
-Welcome to the SEPARE-WORLD-ITEMS wiki!
+Welcome to the **SEPARE-WORLD-ITEMS** wiki!
 
 ## Language Translated:
 
@@ -20,41 +20,48 @@ Translated plugin here: https://crowdin.com/project/separe-world-items
 
 ---
 
+## Dependencies (Optional)
+
+- (Recomendated MC 1.20 or Height) [MyWorlds](https://www.spigotmc.org/resources/myworlds.39594/)
+- MultiverseCore: [https://dev.bukkit.org/projects/multiverse-core](https://dev.bukkit.org/projects/multiverse-core)
+
+---
+
 ## Version Support
 
 > Lasted DEV (1.2.20-DEV-101) Update:
 - Currently Bukkit base is not used, Spigot or other versions are used.
 
-| Minecraft Version | Spigot | Paper | Purpur |
-| -------------- | ------ | ----- | ------ |
-| 1.20.1 | ✅ | ✅ | ✅ |
-| 1.20 | ✅ | ❔ Not Testing | ✅ |
-| 1.19.4 | ✅ | ✅ | ✅ |
+| Minecraft Version | Spigot | Paper | Purpur | Folia |
+| -------------- | ------ | ----- | ------ | ------ |
+| 1.20.1 | ✅ | ✅ | ✅ | ❔ Not Full Testing |
+| 1.20 | ✅ | ✅ | ✅ | :x: |
+| 1.19.4 | ✅ | ✅ | ✅ | :x: |
 
 > Lasted Update:
 - Currently Bukkit base is not used, Spigot or other versions are used.
 
-| Minecraft Version | Spigot | Paper | Purpur |
-| -------------- | ------ | ----- | ------ |
-| 1.20.1 | ✅ | ✅ | ✅ |
-| 1.20 | ✅ | ❔ Not Full Testing | ❔ Not Full Testing |
-| 1.19 > 1.19.4 | ✅ | ✅ | ✅ (1.19.4) |
-| 1.18 > 1.18.2 | ✅ | ✅ | ✅ (1.18.2) |
-| 1.17 > 1.17.1 | ✅ | ✅ | ✅ (1.17.1) |
-| 1.16.5 | ✅ | ✅ | ✅ | ✅ |
-| 1.16 > 1.16.4 | ❔ No Testing | ❔ No Testing | ❔ No Testing |
-| 1.15 > 1.15.2 | ❔ No Testing | ❔ No Testing | ❔ No Testing |
-| 1.14 > 1.14.4 | ❔ No Testing | ❔ No Testing | ❔ No Testing |
-| 1.13 > 1.13.2 | ❔ No Testing | ❔ No Testing | Does not exist for this version. |
-| 1.12.2 | ✅ | ❔ No Testing | Does not exist for this version. |
-| 1.12 > 1.12.1 | ❔ No Testing | ❔ No Testing | Does not exist for this version. |
-| 1.11 > 1.11.2 | ❔ No Testing | ❔ No Testing | Does not exist for this version. |
-| 1.10 > 1.10.2 | ❔ No Testing | ❔ No Testing | Does not exist for this version. |
-| 1.9 > 1.9.4 | ❔ No Testing | ❔ No Testing | Does not exist for this version. |
-| 1.8.8 > 1.8.9 | ❔ No Testing | ❔ No Testing | Does not exist for this version. |
-| 1.8 > 1.8.7 | :x: | :x: | Does not exist for this version. |
-| 1.7 > 1.7.10 | :x: | :x: | Does not exist for this version. |
-| < 1.7 < | :x: | :x: | Does not exist for this version. |
+| Minecraft Version | Spigot | Paper | Purpur | Folia | CatServer | Magma | Mohist | 
+| -------------- | ------ | ----- | ------ | ------ | ------ | ------ | ------ |
+| 1.20.1 | ✅ | ✅ | ✅ | ❔ Not Full Testing | Not exist |
+| 1.20 | ✅ | ✅ | ✅ | ❌ | Not exist |
+| 1.19 > 1.19.4 | ✅ | ✅ | ✅ (1.19.4) | ❌ | Not exist |
+| 1.18 > 1.18.2 | ✅ | ✅ | ✅ (1.18.2) | ❌ | ❔ No Testing (1.18.2) |
+| 1.17 > 1.17.1 | ✅ | ✅ | ✅ (1.17.1) | ❌ | Not exist |
+| 1.16.5 | ✅ | ✅ | ✅ | ❌ | ❔ No Testing |
+| 1.16 > 1.16.4 | ❔ No Testing | ❔ No Testing | ❔ No Testing | ❌ | Not exist |
+| 1.15 > 1.15.2 | ❔ No Testing | ❔ No Testing | ❔ No Testing | ❌ | Not exist |
+| 1.14 > 1.14.4 | ❔ No Testing | ❔ No Testing | ❔ No Testing | ❌ | Not exist |
+| 1.13 > 1.13.2 | ❔ No Testing | ❔ No Testing | Not exist | ❌ | Not exist |
+| 1.12.2 | ✅ | ❔ No Testing | Not exist | ❌ | ❔ No Testing |
+| 1.12 > 1.12.1 | ❔ No Testing | ❔ No Testing | Not exist | ❌ | Not exist |
+| 1.11 > 1.11.2 | ❔ No Testing | ❔ No Testing | Not exist | ❌ | Not exist |
+| 1.10 > 1.10.2 | ❔ No Testing | ❔ No Testing | Not exist | ❌ | Not exist |
+| 1.9 > 1.9.4 | ❔ No Testing | ❔ No Testing | Not exist | ❌ | Not exist |
+| 1.8.8 > 1.8.9 | ❔ No Testing | ❔ No Testing | Not exist | ❌ | Not exist |
+| 1.8 > 1.8.7 | :x: | :x: | Not exist | ❌ | Not exist |
+| 1.7 > 1.7.10 | :x: | :x: | Not exist | ❌ | Not exist |
+| < 1.7 < | :x: | :x: | Not exist | ❌ | Not exist |
 
 ---
 
