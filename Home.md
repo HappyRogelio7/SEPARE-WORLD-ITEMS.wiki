@@ -8,7 +8,7 @@ Translated plugin here: https://crowdin.com/project/separe-world-items
 
 ## Download
 
-[Download 1.2.20 / Minecraft Version Support 1.8.8 - 1.20.1 ](https://github.com/HappyRogelio7/SEPARE-WORLD-ITEMS/blob/master/SepareWorldItems-Downloads/Updates/SepareWorldItems-1.2.20.jar)
+[Download 1.2.20 / Minecraft Version Support 1.8.8 - 1.20.2 ](https://github.com/HappyRogelio7/SEPARE-WORLD-ITEMS/blob/master/SepareWorldItems-Downloads/Updates/SepareWorldItems-1.2.20.jar)
 
 ---
 
@@ -34,6 +34,7 @@ Translated plugin here: https://crowdin.com/project/separe-world-items
 
 | Minecraft Version | Spigot | Paper | Purpur | Folia |
 | -------------- | ------ | ----- | ------ | ------ |
+| 1.20.2 | ✅ | ✅ | ✅ | ❔ Not Full Testing |
 | 1.20.1 | ✅ | ✅ | ✅ | ❔ Not Full Testing |
 | 1.20 | ✅ | ✅ | ✅ | :x: |
 | 1.19.4 | ✅ | ✅ | ✅ | :x: |
@@ -43,6 +44,7 @@ Translated plugin here: https://crowdin.com/project/separe-world-items
 
 | Minecraft Version | Spigot | Paper | Purpur | Folia | CatServer | Magma | Mohist | 
 | -------------- | ------ | ----- | ------ | ------ | ------ | ------ | ------ |
+| 1.20.2 | ✅ | ✅ | ✅ | ❔ Not Full Testing | Not exist |
 | 1.20.1 | ✅ | ✅ | ✅ | ❔ Not Full Testing | Not exist |
 | 1.20 | ✅ | ✅ | ✅ | ❌ | Not exist |
 | 1.19 > 1.19.4 | ✅ | ✅ | ✅ (1.19.4) | ❌ | Not exist |
