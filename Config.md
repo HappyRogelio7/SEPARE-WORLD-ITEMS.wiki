@@ -4,7 +4,7 @@
 
 #
 # SepareWorldItems 1.2.20
-# Tutorial: https://github.com/HappyRogelio7/SEPARE-WORLD-ITEMS/wiki
+# Tutorial: https://github.com/Happyuky7/SEPARE-WORLD-ITEMS/wiki
 # Discord OR Support: https://discord.gg/3EebYUyeUX
 # Config Plugin SepareWorldItems 1.2.20
 # Update = true
@@ -12,7 +12,7 @@
 #
 general:
   update: true
-  update-link: "https://github.com/HappyRogelio7/SEPARE-WORLD-ITEMS/" #Do not change.
+  update-link: "https://github.com/Happyuky7/SEPARE-WORLD-ITEMS/" #Do not change.
   config: 1.2.20 #Do not change
 
 experimental:
