@@ -73,7 +73,7 @@ Translated plugin here: https://crowdin.com/project/separe-world-items
 
 ## Download Legacy
 
-[Download / 1.17-1.19 Version Java 17 (SepareWorldItems-1.2.18.jar) ](https://github.com/HappyRogelio7/SEPARE-WORLD-ITEMS/blob/master/SepareWorldItems-Downloads/Updates/SepareWorldItems-1.2.18.jar)
+[Download / 1.17-1.19 Version Java 17 (SepareWorldItems-1.2.18.jar) ](https://github.com/Happyuky7/SEPARE-WORLD-ITEMS/blob/master/SepareWorldItems-Downloads/Updates/SepareWorldItems-1.2.18.jar)
 
-[Dowlnoad / 1.8-1.16 Version java 11 (SepareWorldItems-1.2.18-Legacy.jar) ](https://github.com/HappyRogelio7/SEPARE-WORLD-ITEMS/blob/master/SepareWorldItems-Downloads/Updates/SepareWorldItems-1.2.18-Legacy.jar)
+[Dowlnoad / 1.8-1.16 Version java 11 (SepareWorldItems-1.2.18-Legacy.jar) ](https://github.com/Happyuky7/SEPARE-WORLD-ITEMS/blob/master/SepareWorldItems-Downloads/Updates/SepareWorldItems-1.2.18-Legacy.jar)
 
