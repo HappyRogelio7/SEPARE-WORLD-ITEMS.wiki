@@ -8,7 +8,7 @@ Translated plugin here: https://crowdin.com/project/separe-world-items
 
 ## Download
 
-[Download 1.2.20 / Minecraft Version Support 1.8.8 - 1.20.2 ](https://github.com/HappyRogelio7/SEPARE-WORLD-ITEMS/blob/master/SepareWorldItems-Downloads/Updates/SepareWorldItems-1.2.20.jar)
+[Download 1.2.20 / Minecraft Version Support 1.8.8 - 1.20.4 ](https://github.com/HappyRogelio7/SEPARE-WORLD-ITEMS/blob/master/SepareWorldItems-Downloads/Updates/SepareWorldItems-1.2.20.jar)
 
 ---
 
