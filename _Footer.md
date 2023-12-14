@@ -1,1 +1,1 @@
-        Copyright 2017-2024 | BY: [@Happyuky7](https://github.com/Happyuky7)
+        Copyright 2017-2024 | BY: Happyuky7
