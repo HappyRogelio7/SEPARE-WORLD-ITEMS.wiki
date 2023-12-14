@@ -8,15 +8,15 @@ Translated plugin here: https://crowdin.com/project/separe-world-items
 
 ## Download
 
-[Download 1.2.20 / Minecraft Version Support 1.8.8 - 1.20.4 ](https://github.com/HappyRogelio7/SEPARE-WORLD-ITEMS/blob/master/SepareWorldItems-Downloads/Updates/SepareWorldItems-1.2.20.jar)
+[Download 1.2.20 / Minecraft Version Support 1.8.8 - 1.20.4 ](https://github.com/Happyuky7/SEPARE-WORLD-ITEMS/blob/master/SepareWorldItems-Downloads/Updates/SepareWorldItems-1.2.20.jar)
 
 ---
 
 ## Dev Versions, BETA, ALPHA.
 
-[Download / Dev-VERSION (1.2.20-DEV-101)](https://github.com/HappyRogelio7/SEPARE-WORLD-ITEMS/blob/master/SepareWorldItems-Downloads/Dev-Version/SepareWorldItems-1.2.20-DEV-101.jar)
+[Download / Dev-VERSION (1.2.20-DEV-101)](https://github.com/Happyuky7/SEPARE-WORLD-ITEMS/blob/master/SepareWorldItems-Downloads/Dev-Version/SepareWorldItems-1.2.20-DEV-101.jar)
 
-[Download / FINAL ALPHA Bypass Option (V10) (1.2.19-DEV-117)](https://github.com/HappyRogelio7/SEPARE-WORLD-ITEMS/tree/master/SepareWorldItems-Downloads/Dev-Version/Version%201.2.19-DEVS/SepareWorldItems-1.2.19-DEV-117.jar)
+[Download / FINAL ALPHA Bypass Option (V10) (1.2.19-DEV-117)](https://github.com/Happyuky7/SEPARE-WORLD-ITEMS/tree/master/SepareWorldItems-Downloads/Dev-Version/Version%201.2.19-DEVS/SepareWorldItems-1.2.19-DEV-117.jar)
 
 ---
 
@@ -34,6 +34,8 @@ Translated plugin here: https://crowdin.com/project/separe-world-items
 
 | Minecraft Version | Spigot | Paper | Purpur | Folia |
 | -------------- | ------ | ----- | ------ | ------ |
+| 1.20.4 | ✅ | ✅ | ✅ | ❔ Not Full Testing |
+| 1.20.3 | ✅ | ✅ | ✅ | ❔ Not Full Testing |
 | 1.20.2 | ✅ | ✅ | ✅ | ❔ Not Full Testing |
 | 1.20.1 | ✅ | ✅ | ✅ | ❔ Not Full Testing |
 | 1.20 | ✅ | ✅ | ✅ | :x: |
@@ -44,6 +46,8 @@ Translated plugin here: https://crowdin.com/project/separe-world-items
 
 | Minecraft Version | Spigot | Paper | Purpur | Folia | CatServer | Magma | Mohist | 
 | -------------- | ------ | ----- | ------ | ------ | ------ | ------ | ------ |
+| 1.20.4 | ✅ | ✅ | ✅ | ❔ Not Full Testing | Not exist |
+| 1.20.3 | ✅ | ✅ | ✅ | ❔ Not Full Testing | Not exist |
 | 1.20.2 | ✅ | ✅ | ✅ | ❔ Not Full Testing | Not exist |
 | 1.20.1 | ✅ | ✅ | ✅ | ❔ Not Full Testing | Not exist |
 | 1.20 | ✅ | ✅ | ✅ | ❌ | Not exist |
