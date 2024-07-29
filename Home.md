@@ -8,7 +8,7 @@ Translated plugin here: https://crowdin.com/project/separe-world-items
 
 ## Download
 
-[Download 1.2.20 / Minecraft Version Support 1.8.8 - 1.20.4 ](https://github.com/Happyuky7/SEPARE-WORLD-ITEMS/blob/master/SepareWorldItems-Downloads/Updates/SepareWorldItems-1.2.20.jar)
+[Download 1.2.21 / Minecraft Version Support 1.8.8 - 1.21 ](https://github.com/Happyuky7/SEPARE-WORLD-ITEMS/blob/master/SepareWorldItems-Downloads/Updates/SepareWorldItems-1.2.21.jar)
 
 ---
 
@@ -34,11 +34,8 @@ Translated plugin here: https://crowdin.com/project/separe-world-items
 
 | Minecraft Version | Spigot | Paper | Purpur | Folia |
 | -------------- | ------ | ----- | ------ | ------ |
-| 1.20.4 | ✅ | ✅ | ✅ | ❔ Not Full Testing |
-| 1.20.3 | ✅ | ✅ | ✅ | ❔ Not Full Testing |
-| 1.20.2 | ✅ | ✅ | ✅ | ❔ Not Full Testing |
-| 1.20.1 | ✅ | ✅ | ✅ | ❔ Not Full Testing |
-| 1.20 | ✅ | ✅ | ✅ | :x: |
+| 1.21 | ✅ | ✅ | ✅ | ❔ Not Full Testing |
+| 1.20.X | ✅ | ✅ | ✅ | ❔ Not Full Testing |
 | 1.19.4 | ✅ | ✅ | ✅ | :x: |
 
 > Lasted Update:
@@ -46,6 +43,9 @@ Translated plugin here: https://crowdin.com/project/separe-world-items
 
 | Minecraft Version | Spigot | Paper | Purpur | Folia | CatServer | Magma | Mohist | 
 | -------------- | ------ | ----- | ------ | ------ | ------ | ------ | ------ |
+| 1.21 | ✅ | ✅ | ✅ | ❔ Not Full Testing | Not exist |
+| 1.20.6 | ✅ | ✅ | ✅ | ❔ Not Full Testing | Not exist |
+| 1.20.5 | ✅ | ✅ | ✅ | ❔ Not Full Testing | Not exist |
 | 1.20.4 | ✅ | ✅ | ✅ | ❔ Not Full Testing | Not exist |
 | 1.20.3 | ✅ | ✅ | ✅ | ❔ Not Full Testing | Not exist |
 | 1.20.2 | ✅ | ✅ | ✅ | ❔ Not Full Testing | Not exist |
