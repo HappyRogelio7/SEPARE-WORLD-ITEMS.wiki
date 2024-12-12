@@ -3,23 +3,42 @@
 ```yaml
 
 #
-# SepareWorldItems 1.2.21
-# Tutorial: https://github.com/HappyRogelio7/SEPARE-WORLD-ITEMS/wiki
+# SepareWorldItems
+# Version: 1.2.22
+# Tutorial: https://github.com/Happyuky7/SEPARE-WORLD-ITEMS/wiki
 # Discord OR Support: https://discord.gg/3EebYUyeUX
-# Config Plugin SepareWorldItems 1.2.21
-# Update = true
-# Config = 1.2.21
 #
-general:
-  update: true
-  update-link: "https://github.com/HappyRogelio7/SEPARE-WORLD-ITEMS/" #Do not change.
-  config: 1.2.21 #Do not change
+
+# Config Version: 1.2.22
+config-version: 1.2.22
 
 experimental:
-  lang: en_US #Change the language of the plugin.
-#
-# Options.
-#
+  lang: en_US
+  auto-download-lang: true
+  backups:
+    enable: true #Enable or disable automatic backup.
+    interval: 1 # Interval in days.
+    #max-backups: 5 #No recommended to change, maximum number of backups. | In development.
+
+# Basic Config for functions.
+
+# Groups:
+# Recommended: default, no remove or change.
+# You can add more groups.
+groups:
+  - default
+  - otherworldgroup
+
+# Worlds:
+# In the worlds section you can set the group for each world.
+# Worlds is case sensitive.
+# Format --> world: group
+worlds:
+  world: default
+  world_nether: otherworldgroup
+  world_the_end: default
+
+# Options:
 Options:
   default-groups: "default" #This function is in the testing phase.
   gamemode: false #Save Gamemode player.
@@ -39,12 +58,5 @@ Options:
   #
   bypass-world-options:
     use_bypass: false
-
-groups:
-  - default
-worlds:
-  world: default
-  world_nether: default
-  world_the_end: default
 
 ```
