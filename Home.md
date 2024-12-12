@@ -2,7 +2,7 @@ Welcome to the **SEPARE-WORLD-ITEMS** wiki!
 
 ## Language Translated:
 
-Translated plugin here: https://crowdin.com/project/separe-world-items
+Translated plugin here: https://github.com/Happyuky7/SEPARE-WORLD-ITEMS/tree/master/langs
 
 ---
 
@@ -10,47 +10,53 @@ Translated plugin here: https://crowdin.com/project/separe-world-items
 
 [Download 1.2.21 / Minecraft Version Support 1.8.8 - 1.21 ](https://github.com/Happyuky7/SEPARE-WORLD-ITEMS/blob/master/SepareWorldItems-Downloads/Updates/SepareWorldItems-1.2.21.jar)
 
+### Support new options (BETA)
+[Download 1.2.22-DEV-100 / Minecraft Version Support 1.8.8 - 1.21.4 ](https://github.com/Happyuky7/SEPARE-WORLD-ITEMS/blob/master/SepareWorldItems-Downloads/Updates/SepareWorldItems-1.2.22-DEV-100.jar)
+
+
 ---
 
 ## Dev Versions, BETA, ALPHA.
 
-[Download / Dev-VERSION (1.2.20-DEV-101)](https://github.com/Happyuky7/SEPARE-WORLD-ITEMS/blob/master/SepareWorldItems-Downloads/Dev-Version/SepareWorldItems-1.2.20-DEV-101.jar)
+[Download / Dev-VERSION (1.2.22-DEV-100)](https://github.com/Happyuky7/SEPARE-WORLD-ITEMS/blob/master/SepareWorldItems-Downloads/Updates/SepareWorldItems-1.2.22-DEV-100.jar)
 
-[Download / FINAL ALPHA Bypass Option (V10) (1.2.19-DEV-117)](https://github.com/Happyuky7/SEPARE-WORLD-ITEMS/tree/master/SepareWorldItems-Downloads/Dev-Version/Version%201.2.19-DEVS/SepareWorldItems-1.2.19-DEV-117.jar)
+
 
 ---
 
 ## Dependencies (Optional)
 
-- (Recomendated MC 1.20 or Height) [MyWorlds](https://www.spigotmc.org/resources/myworlds.39594/)
-- MultiverseCore: [https://dev.bukkit.org/projects/multiverse-core](https://dev.bukkit.org/projects/multiverse-core)
+- (RECOMENDATED!) MultiverseCore: [https://dev.bukkit.org/projects/multiverse-core](https://dev.bukkit.org/projects/multiverse-core)
+- [MyWorlds](https://www.spigotmc.org/resources/myworlds.39594/)
 
 ---
 
 ## Version Support
 
-> Lasted DEV (1.2.20-DEV-101) Update:
+> Lasted DEV (1.2.22-DEV-100) Update:
 - Currently Bukkit base is not used, Spigot or other versions are used.
 
-| Minecraft Version | Spigot | Paper | Purpur | Folia |
-| -------------- | ------ | ----- | ------ | ------ |
+| Minecraft Version | Spigot | Paper | Purpur | Folia | Mods servers no testing |
+| -------------- | ------ | ----- | ------ | ------ | ------ |
+| 1.21.4 | ✅ | ✅ | ✅ | ❔ Not Full Testing | |
+| 1.21.3 | ✅ | ✅ | ✅ | ❔ Not Full Testing |
+| 1.21.2 | ✅ | ✅ | ✅ | ❔ Not Full Testing |
+| 1.21.1 | ✅ | ✅ | ✅ | ❔ Not Full Testing |
 | 1.21 | ✅ | ✅ | ✅ | ❔ Not Full Testing |
 | 1.20.X | ✅ | ✅ | ✅ | ❔ Not Full Testing |
-| 1.19.4 | ✅ | ✅ | ✅ | :x: |
+
 
 > Lasted Update:
 - Currently Bukkit base is not used, Spigot or other versions are used.
 
 | Minecraft Version | Spigot | Paper | Purpur | Folia | CatServer | Magma | Mohist | 
 | -------------- | ------ | ----- | ------ | ------ | ------ | ------ | ------ |
+| 1.21.4 | ✅ | ✅ | ✅ | ❔ Not Full Testing | Not exist |
+| 1.21.3 | ✅ | ✅ | ✅ | ❔ Not Full Testing | Not exist |
+| 1.21.2 | ✅ | ✅ | ✅ | ❔ Not Full Testing | Not exist |
+| 1.21.1 | ✅ | ✅ | ✅ | ❔ Not Full Testing | Not exist |
 | 1.21 | ✅ | ✅ | ✅ | ❔ Not Full Testing | Not exist |
-| 1.20.6 | ✅ | ✅ | ✅ | ❔ Not Full Testing | Not exist |
-| 1.20.5 | ✅ | ✅ | ✅ | ❔ Not Full Testing | Not exist |
-| 1.20.4 | ✅ | ✅ | ✅ | ❔ Not Full Testing | Not exist |
-| 1.20.3 | ✅ | ✅ | ✅ | ❔ Not Full Testing | Not exist |
-| 1.20.2 | ✅ | ✅ | ✅ | ❔ Not Full Testing | Not exist |
-| 1.20.1 | ✅ | ✅ | ✅ | ❔ Not Full Testing | Not exist |
-| 1.20 | ✅ | ✅ | ✅ | ❌ | Not exist |
+| 1.20 > 1.20.6 | ✅ | ✅ | ✅ | ❌ | Not exist |
 | 1.19 > 1.19.4 | ✅ | ✅ | ✅ (1.19.4) | ❌ | Not exist |
 | 1.18 > 1.18.2 | ✅ | ✅ | ✅ (1.18.2) | ❌ | ❔ No Testing (1.18.2) |
 | 1.17 > 1.17.1 | ✅ | ✅ | ✅ (1.17.1) | ❌ | Not exist |
@@ -77,3 +83,4 @@ Translated plugin here: https://crowdin.com/project/separe-world-items
 
 [Dowlnoad / 1.8-1.16 Version java 11 (SepareWorldItems-1.2.18-Legacy.jar) ](https://github.com/Happyuky7/SEPARE-WORLD-ITEMS/blob/master/SepareWorldItems-Downloads/Updates/SepareWorldItems-1.2.18-Legacy.jar)
 
+[Download / FINAL ALPHA Bypass Option (V10) (1.2.19-DEV-117)](https://github.com/Happyuky7/SEPARE-WORLD-ITEMS/tree/master/SepareWorldItems-Downloads/Dev-Version/Version%201.2.19-DEVS/SepareWorldItems-1.2.19-DEV-117.jar)
