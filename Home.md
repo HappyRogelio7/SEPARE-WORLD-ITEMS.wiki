@@ -8,14 +8,14 @@ Translated plugin here: https://github.com/Happyuky7/SEPARE-WORLD-ITEMS/tree/mas
 
 ## Download
 
-[Download 1.2.22 / Minecraft Version Support 1.8.8 - 1.21.4 ](https://github.com/Happyuky7/SEPARE-WORLD-ITEMS/releases)
+[Download 1.2.23 / Minecraft Version Support 1.8.8 - 1.21.4 ](https://github.com/Happyuky7/SEPARE-WORLD-ITEMS/releases)
 
 
 ---
 
 ## Dev Versions, BETA, ALPHA.
 
-[Download / Dev-VERSION (1.2.22-DEV-100)](https://github.com/Happyuky7/SEPARE-WORLD-ITEMS/blob/master/SepareWorldItems-Downloads/Updates/SepareWorldItems-1.2.22-DEV-100.jar)
+[Download / Dev-Version (1.2.23-DEV | Beta Support for EssentialsX)](https://github.com/Happyuky7/SEPARE-WORLD-ITEMS/blob/master/SepareWorldItems-Downloads/Updates/SepareWorldItems-1.2.23.jar)
 
 
 
@@ -30,7 +30,7 @@ Translated plugin here: https://github.com/Happyuky7/SEPARE-WORLD-ITEMS/tree/mas
 
 ## Version Support
 
-> Lasted DEV (1.2.22-DEV-100) Update:
+> Lasted DEV (1.2.23-DEV) Update:
 - Currently Bukkit base is not used, Spigot or other versions are used.
 
 | Minecraft Version | Spigot | Paper | Purpur | Folia | Mods servers no testing |
