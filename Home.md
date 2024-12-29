@@ -46,31 +46,31 @@ Translated plugin here: https://github.com/Happyuky7/SEPARE-WORLD-ITEMS/tree/mas
 > Lasted Update:
 - Currently Bukkit base is not used, Spigot or other versions are used.
 
-| Minecraft Version | Spigot | Paper | Purpur | Folia | CatServer | Magma | Mohist | 
-| -------------- | ------ | ----- | ------ | ------ | ------ | ------ | ------ |
-| 1.21.4 | ✅ | ✅ | ✅ | ❔ Not Full Testing | Not exist |
-| 1.21.3 | ✅ | ✅ | ✅ | ❔ Not Full Testing | Not exist |
-| 1.21.2 | ✅ | ✅ | ✅ | ❔ Not Full Testing | Not exist |
-| 1.21.1 | ✅ | ✅ | ✅ | ❔ Not Full Testing | Not exist |
-| 1.21 | ✅ | ✅ | ✅ | ❔ Not Full Testing | Not exist |
-| 1.20 > 1.20.6 | ✅ | ✅ | ✅ | ❌ | Not exist |
-| 1.19 > 1.19.4 | ✅ | ✅ | ✅ (1.19.4) | ❌ | Not exist |
-| 1.18 > 1.18.2 | ✅ | ✅ | ✅ (1.18.2) | ❌ | ❔ No Testing (1.18.2) |
-| 1.17 > 1.17.1 | ✅ | ✅ | ✅ (1.17.1) | ❌ | Not exist |
-| 1.16.5 | ✅ | ✅ | ✅ | ❌ | ❔ No Testing |
-| 1.16 > 1.16.4 | ❔ No Testing | ❔ No Testing | ❔ No Testing | ❌ | Not exist |
-| 1.15 > 1.15.2 | ❔ No Testing | ❔ No Testing | ❔ No Testing | ❌ | Not exist |
-| 1.14 > 1.14.4 | ❔ No Testing | ❔ No Testing | ❔ No Testing | ❌ | Not exist |
-| 1.13 > 1.13.2 | ❔ No Testing | ❔ No Testing | Not exist | ❌ | Not exist |
-| 1.12.2 | ✅ | ❔ No Testing | Not exist | ❌ | ❔ No Testing |
-| 1.12 > 1.12.1 | ❔ No Testing | ❔ No Testing | Not exist | ❌ | Not exist |
-| 1.11 > 1.11.2 | ❔ No Testing | ❔ No Testing | Not exist | ❌ | Not exist |
-| 1.10 > 1.10.2 | ❔ No Testing | ❔ No Testing | Not exist | ❌ | Not exist |
-| 1.9 > 1.9.4 | ❔ No Testing | ❔ No Testing | Not exist | ❌ | Not exist |
-| 1.8.8 > 1.8.9 | ❔ No Testing | ❔ No Testing | Not exist | ❌ | Not exist |
-| 1.8 > 1.8.7 | :x: | :x: | Not exist | ❌ | Not exist |
-| 1.7 > 1.7.10 | :x: | :x: | Not exist | ❌ | Not exist |
-| < 1.7 < | :x: | :x: | Not exist | ❌ | Not exist |
+| Minecraft Version | Spigot | Paper | Purpur | Folia | CatServer (❔ No Testing) | MoHist (❔ No Testing) |
+| -------------- | ------ | ----- | ------ | ------- | ---- | ---- |
+| 1.21.4 | ✅ | ✅ | ✅ | ❔ No Testing |
+| 1.21.3 | ✅ | ✅ | ✅ | ❔ No Testing |
+| 1.21.2 | ✅ | ✅ | ✅ | ❔ No Testing |
+| 1.21.1 | ✅ | ✅ | ✅ | ❔ No Testing |
+| 1.21 | ✅ | ✅* | ✅ | ❔ No Testing |
+| 1.20 > 1.20.6| ✅ | ✅ | ✅ | ❔ No Testing |
+| 1.19 > 1.19.4 | ✅ | ✅ | ✅ | ❔ No Testing |
+| 1.18 > 1.18.2 | ✅ | ✅ | ✅ | :x: |
+| 1.17 > 1.17.1 | ✅ | ✅ | ✅ | :x: |
+| 1.16.5 | ✅ | ✅ | ✅ | :x: |
+| 1.16 > 1.16.4 | ✅ | ✅ | ✅ | :x: |
+| 1.15 > 1.15.2 | ✅ | ❔ No Testing | ❔ No Testing | :x: |
+| 1.14 > 1.14.4 | ✅ | ❔ No Testing | ❔ No Testing | :x: |
+| 1.13 > 1.13.2 | ✅ | ❔ No Testing | ❔ No Testing | :x: |
+| 1.12.2 | ✅ | ❔ No Testing | :x: | :x: |
+| 1.12 > 1.12.1 | ✅ | ❔ No Testing | :x: | :x: |
+| 1.11 > 1.11.2 | ✅ | ❔ No Testing | :x: | :x: |
+| 1.10 > 1.10.2 | ✅ | ❔ No Testing | :x: | :x: |
+| 1.9 > 1.9.4 | ✅ | ❔ No Testing | :x: | :x: |
+| 1.8.8 > 1.8.9 | ✅ | ❔ No Testing | :x: | :x: |
+| 1.8 > 1.8.7 | :x: | :x: | :x: | :x: |
+| 1.7 > 1.7.10 | :x: | :x: | :x: | :x: |
+| < 1.7 < | :x: | :x: | :x: | :x: |
 
 ---
 
