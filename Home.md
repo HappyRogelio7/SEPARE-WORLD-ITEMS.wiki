@@ -52,7 +52,7 @@ Translated plugin here: https://github.com/Happyuky7/SEPARE-WORLD-ITEMS/tree/mas
 | 1.21.3 | ✅ | ✅ | ✅ | ❔ No Testing |
 | 1.21.2 | ✅ | ✅ | ✅ | ❔ No Testing |
 | 1.21.1 | ✅ | ✅ | ✅ | ❔ No Testing |
-| 1.21 | ✅ | ✅* | ✅ | ❔ No Testing |
+| 1.21 | ✅ | ✅ | ✅ | ❔ No Testing |
 | 1.20 > 1.20.6| ✅ | ✅ | ✅ | ❔ No Testing |
 | 1.19 > 1.19.4 | ✅ | ✅ | ✅ | ❔ No Testing |
 | 1.18 > 1.18.2 | ✅ | ✅ | ✅ | :x: |
