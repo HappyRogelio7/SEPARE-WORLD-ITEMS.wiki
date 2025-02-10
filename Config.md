@@ -1,4 +1,4 @@
-# Config YML Lasted (2.0.0-DEV-100):
+# Config YAML Lasted (2.0.0-DEV-100):
 ```yaml
 
 
@@ -98,7 +98,7 @@ worlds:
 
 ```
 
-# Config YML Legacy:
+# Config YAML Legacy:
 ```yaml
 
 #
