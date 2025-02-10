@@ -11,11 +11,15 @@ Translated plugin here: https://github.com/Happyuky7/SEPARE-WORLD-ITEMS/tree/mas
 [Download 1.2.24 / Minecraft Version Support 1.8.8 - 1.21.4 ](https://github.com/Happyuky7/SEPARE-WORLD-ITEMS/releases)
 
 
+
+[Languages Legacy](https://github.com/Happyuky7/SEPARE-WORLD-ITEMS/tree/master/Legacy/)
+
+
 ---
 
 ## Dev Versions, BETA, ALPHA.
 
-[Download / Dev-Version (1.2.25-DEV-103 | Beta Support for EssentialsX and New Lang System)](https://github.com/Happyuky7/SEPARE-WORLD-ITEMS/blob/master/SepareWorldItems-Downloads/Updates/SepareWorldItems-1.2.25.jar)
+[Download / Dev-Version (2.0.0-DEV-100 | RECODE AND NEW Versions]()
 
 
 
@@ -30,7 +34,7 @@ Translated plugin here: https://github.com/Happyuky7/SEPARE-WORLD-ITEMS/tree/mas
 
 ## Version Support
 
-> Lasted DEV (1.2.25-DEV-103) Update:
+> Lasted DEV (2.0.0-DEV-100) Update:
 - Currently Bukkit base is not used, Spigot or other versions are used.
 
 | Minecraft Version | Spigot | Paper | Purpur | Folia | Mods servers no testing |
@@ -75,6 +79,8 @@ Translated plugin here: https://github.com/Happyuky7/SEPARE-WORLD-ITEMS/tree/mas
 ---
 
 ## Download Legacy
+
+[Download 1.2.x / LASTED Legacy Versiion](https://github.com/Happyuky7/SEPARE-WORLD-ITEMS/tree/master/Legacy/)
 
 [Download / 1.17-1.19 Version Java 17 (SepareWorldItems-1.2.18.jar) ](https://github.com/Happyuky7/SEPARE-WORLD-ITEMS/blob/master/SepareWorldItems-Downloads/Updates/SepareWorldItems-1.2.18.jar)
 
