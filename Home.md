@@ -8,6 +8,8 @@ Translated plugin here: https://github.com/Happyuky7/SEPARE-WORLD-ITEMS/tree/mas
 
 ## Download
 
+[2.0.0-DEV-100 | NEW VERSION PLUGIN IN DEVELOPMENT download testings here](https://github.com/Happyuky7/SEPARE-WORLD-ITEMS/releases/tag/2.0.0-DEV-100)
+
 [Download 1.2.26 / Minecraft Version Support 1.8.8 - 1.21.4 ](https://github.com/Happyuky7/SEPARE-WORLD-ITEMS/releases)
 
 
