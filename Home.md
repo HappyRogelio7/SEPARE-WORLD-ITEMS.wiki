@@ -41,12 +41,12 @@ Translated plugin here: https://github.com/Happyuky7/SEPARE-WORLD-ITEMS/tree/mas
 
 | Minecraft Version | Spigot | Paper | Purpur | Folia | Mods servers no testing |
 | -------------- | ------ | ----- | ------ | ------ | ------ |
-| 1.21.4 | ✅ | ✅ | ✅ | ❔ Not Full Testing | |
-| 1.21.3 | ✅ | ✅ | ✅ | ❔ Not Full Testing |
-| 1.21.2 | ✅ | ✅ | ✅ | ❔ Not Full Testing |
-| 1.21.1 | ✅ | ✅ | ✅ | ❔ Not Full Testing |
-| 1.21 | ✅ | ✅ | ✅ | ❔ Not Full Testing |
-| 1.20.X | ✅ | ✅ | ✅ | ❔ Not Full Testing |
+| 1.21.4 | ✅ | ✅ | ✅ | ✅ | ❔ Not Full Testing | |
+| 1.21.3 | ✅ | ✅ | ✅ | ✅ | ❔ Not Full Testing |
+| 1.21.2 | ✅ | ✅ | ✅ | ✅ | ❔ Not Full Testing |
+| 1.21.1 | ✅ | ✅ | ✅ | ✅ | ❔ Not Full Testing |
+| 1.21 | ✅ | ✅ | ✅ | ✅ | ❔ Not Full Testing |
+| 1.20.X | ✅ | ✅ | ✅ | ✅ | ❔ Not Full Testing |
 
 
 > Lasted Update:
