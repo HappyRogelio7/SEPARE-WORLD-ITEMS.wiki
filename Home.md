@@ -39,7 +39,7 @@ Translated plugin here: https://github.com/Happyuky7/SEPARE-WORLD-ITEMS/tree/mas
 > Lasted DEV (2.0.0-DEV-100) Update:
 - Currently Bukkit base is not used, Spigot or other versions are used.
 
-| Minecraft Version | Spigot | Paper | Purpur | Folia | Mods servers no testing |
+| Minecraft Version | Spigot | Paper | Purpur | Folia | Mods + Plugins Servers |
 | -------------- | ------ | ----- | ------ | ------ | ------ |
 | 1.21.4 | ✅ | ✅ | ✅ | ✅ | ❔ Not Full Testing | |
 | 1.21.3 | ✅ | ✅ | ✅ | ✅ | ❔ Not Full Testing |
