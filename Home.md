@@ -8,11 +8,9 @@ Translated plugin here: https://github.com/Happyuky7/SEPARE-WORLD-ITEMS/tree/mas
 
 ## Download
 
-[2.0.0-DEV-101 | NEW VERSION PLUGIN IN DEVELOPMENT download testings here](https://github.com/Happyuky7/SEPARE-WORLD-ITEMS/releases/tag/2.0.0-DEV-101)
+[Download 2.0.0-DEV-103 (Folia Support) / Minecraft Version Support 1.8.8 - 1.21.5 ](https://github.com/Happyuky7/SEPARE-WORLD-ITEMS/releases)
 
-[Download 1.2.26 / Minecraft Version Support 1.8.8 - 1.21.5 ](https://github.com/Happyuky7/SEPARE-WORLD-ITEMS/releases)
-
-
+[Download 1.2.26 (Legacy plugin version no maintenance) / Minecraft Version Support 1.8.8 - 1.21.4 ](https://github.com/Happyuky7/SEPARE-WORLD-ITEMS/releases)
 
 [Languages Legacy](https://github.com/Happyuky7/SEPARE-WORLD-ITEMS/tree/master/Legacy/)
 
@@ -21,8 +19,7 @@ Translated plugin here: https://github.com/Happyuky7/SEPARE-WORLD-ITEMS/tree/mas
 
 ## Dev Versions, BETA, ALPHA.
 
-[Download / Dev-Version (2.0.0-DEV-101 | RECODE AND NEW Versions]()
-
+[Download / Dev-Version (2.0.0-DEV-103 | RECODE AND NEW Versions]()
 
 
 ---
@@ -36,7 +33,7 @@ Translated plugin here: https://github.com/Happyuky7/SEPARE-WORLD-ITEMS/tree/mas
 
 ## Version Support
 
-> Lasted DEV (2.0.0-DEV-101) Update:
+> Lasted DEV (2.0.0-DEV-103) Update:
 - Currently Bukkit base is not used, Spigot or other versions are used.
 
 | Minecraft Version | Spigot | Paper | Purpur | Folia | Mods + Plugins Servers |
