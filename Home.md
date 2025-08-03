@@ -19,7 +19,7 @@ Translated plugin here: https://github.com/Happyuky7/SEPARE-WORLD-ITEMS/tree/mas
 
 ## Dev Versions, BETA, ALPHA.
 
-[Download / Dev-Version (2.0.0-DEV-103 | RECODE AND NEW Versions]()
+[Download / Dev-Version (2.0.0-DEV-104 | RECODE AND NEW Versions]()
 
 
 ---
@@ -33,7 +33,7 @@ Translated plugin here: https://github.com/Happyuky7/SEPARE-WORLD-ITEMS/tree/mas
 
 ## Version Support
 
-> Lasted DEV (2.0.0-DEV-103) Update:
+> Lasted DEV (2.0.0-DEV-104) Update:
 - Currently Bukkit base is not used, Spigot or other versions are used.
 
 | Minecraft Version | Spigot | Paper | Purpur | Folia | Mods + Plugins Servers |
