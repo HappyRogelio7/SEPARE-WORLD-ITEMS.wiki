@@ -8,7 +8,7 @@ Translated plugin here: https://github.com/Happyuky7/SEPARE-WORLD-ITEMS/tree/mas
 
 ## Download
 
-[Download 2.0.0-DEV-103 (Folia Support) / Minecraft Version Support 1.8.8 - 1.21.5 ](https://github.com/Happyuky7/SEPARE-WORLD-ITEMS/releases)
+[Download 2.0.0-DEV-104 (Folia Support) / Minecraft Version Support 1.8.8 - 1.21.8 ](https://github.com/Happyuky7/SEPARE-WORLD-ITEMS/releases)
 
 [Download 1.2.26 (Legacy plugin version no maintenance) / Minecraft Version Support 1.8.8 - 1.21.4 ](https://github.com/Happyuky7/SEPARE-WORLD-ITEMS/releases/tag/1.2.26)
 
