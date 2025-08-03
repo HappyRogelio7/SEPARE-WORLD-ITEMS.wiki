@@ -10,7 +10,7 @@ Translated plugin here: https://github.com/Happyuky7/SEPARE-WORLD-ITEMS/tree/mas
 
 [Download 2.0.0-DEV-103 (Folia Support) / Minecraft Version Support 1.8.8 - 1.21.5 ](https://github.com/Happyuky7/SEPARE-WORLD-ITEMS/releases)
 
-[Download 1.2.26 (Legacy plugin version no maintenance) / Minecraft Version Support 1.8.8 - 1.21.4 ](https://github.com/Happyuky7/SEPARE-WORLD-ITEMS/releases)
+[Download 1.2.26 (Legacy plugin version no maintenance) / Minecraft Version Support 1.8.8 - 1.21.4 ](https://github.com/Happyuky7/SEPARE-WORLD-ITEMS/releases/tag/1.2.26)
 
 [Languages Legacy](https://github.com/Happyuky7/SEPARE-WORLD-ITEMS/tree/master/Legacy/)
 
@@ -38,7 +38,10 @@ Translated plugin here: https://github.com/Happyuky7/SEPARE-WORLD-ITEMS/tree/mas
 
 | Minecraft Version | Spigot | Paper | Purpur | Folia | Mods + Plugins Servers |
 | -------------- | ------ | ----- | ------ | ------ | ------ |
-| 1.21.5 | ✅ | ✅ | ✅ | ✅ | ❔ Not Full Testing | |
+| 1.21.8 | ✅ | ✅ | ✅ | ✅ | ❔ Not Full Testing | |
+| 1.21.7 | ✅ | ✅ | ✅ | ✅ | ❔ Not Full Testing |
+| 1.21.6 | ✅ | ✅ | ✅ | ✅ | ❔ Not Full Testing |
+| 1.21.5 | ✅ | ✅ | ✅ | ✅ | ❔ Not Full Testing |
 | 1.21.4 | ✅ | ✅ | ✅ | ✅ | ❔ Not Full Testing |
 | 1.21.3 | ✅ | ✅ | ✅ | ✅ | ❔ Not Full Testing |
 | 1.21.2 | ✅ | ✅ | ✅ | ✅ | ❔ Not Full Testing |
@@ -52,6 +55,9 @@ Translated plugin here: https://github.com/Happyuky7/SEPARE-WORLD-ITEMS/tree/mas
 
 | Minecraft Version | Spigot | Paper | Purpur | Folia | CatServer (❔ No Testing) | MoHist (❔ No Testing) |
 | -------------- | ------ | ----- | ------ | ------- | ---- | ---- |
+| 1.21.8 | ✅ | ✅ | ✅ | ❔ No Testing |
+| 1.21.7 | ✅ | ✅ | ✅ | ❔ No Testing |
+| 1.21.6 | ✅ | ✅ | ✅ | ❔ No Testing |
 | 1.21.5 | ✅ | ✅ | ✅ | ❔ No Testing |
 | 1.21.4 | ✅ | ✅ | ✅ | ❔ No Testing |
 | 1.21.3 | ✅ | ✅ | ✅ | ❔ No Testing |
