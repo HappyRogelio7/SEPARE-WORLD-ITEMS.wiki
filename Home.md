@@ -22,7 +22,8 @@ Translated plugin here: https://github.com/Happyuky7/SEPARE-WORLD-ITEMS/tree/mas
 > [!WARNING]  
 > Test version of support in Minecraft 1.21.9, it is recommended to use the latest official version 2.0.0-DEV-104, until the final version of 2.0.0-DEV-105 is released. An initial version was published for testing purposes.
 > 
-> [Download 2.0.0-DEV-105-INITIAL-Support-1.21.9 (Folia Support) / Minecraft Version Support 1.8.8 - 1.21.9 ](https://github.com/Happyuky7/SEPARE-WORLD-ITEMS/releases)
+> [Download 2.0.0-DEV-105-INITIAL-Support-1.21.9 (Folia Support) / Minecraft Version Support 1.8.8 - 1.21.9 ]
+(https://github.com/Happyuky7/SEPARE-WORLD-ITEMS/releases/tag/2.0.0-DEV-105-INITIAL-Support-1.21.9)
 
 [Download / Dev-Version (2.0.0-DEV-104) | RECODE AND NEW Versions](https://github.com/Happyuky7/SEPARE-WORLD-ITEMS/releases)
 
