@@ -8,7 +8,7 @@ Translated plugin here: https://github.com/Happyuky7/SEPARE-WORLD-ITEMS/tree/mas
 
 ## Download
 
-[Download 2.0.0-DEV-104 (Folia Support) / Minecraft Version Support 1.8.8 - 1.21.9 ](https://github.com/Happyuky7/SEPARE-WORLD-ITEMS/releases/tag/2.0.0-DEV-104)
+[Download 2.0.0-DEV-104 (Folia Support) / Minecraft Version Support 1.8.8 - 1.21.10 ](https://github.com/Happyuky7/SEPARE-WORLD-ITEMS/releases/tag/2.0.0-DEV-104)
 
 [Download 1.2.26 (Legacy plugin version no maintenance) / Minecraft Version Support 1.8.8 - 1.21.4 ](https://github.com/Happyuky7/SEPARE-WORLD-ITEMS/releases/tag/1.2.26)
 
@@ -39,11 +39,12 @@ Translated plugin here: https://github.com/Happyuky7/SEPARE-WORLD-ITEMS/tree/mas
 
 ## Version Support
 
-> Lasted DEV (2.0.0-DEV-104) Update:
+> Lasted DEV (2.0.0-DEV-105) Update:
 - Currently Bukkit base is not used, Spigot or other versions are used.
 
 | Minecraft Version | Spigot | Paper | Purpur | Folia | Mods + Plugins Servers |
 | -------------- | ------ | ----- | ------ | ------ | ------ |
+| 1.21.10 | ✅ | ✅ | ✅ | ✅ | ❔ Not Full Testing | |
 | 1.21.9 | ✅ | ✅ | ✅ | ✅ | ❔ Not Full Testing | |
 | 1.21.8 | ✅ | ✅ | ✅ | ✅ | ❔ Not Full Testing | |
 | 1.21.7 | ✅ | ✅ | ✅ | ✅ | ❔ Not Full Testing |
@@ -62,6 +63,7 @@ Translated plugin here: https://github.com/Happyuky7/SEPARE-WORLD-ITEMS/tree/mas
 
 | Minecraft Version | Spigot | Paper | Purpur | Folia | CatServer (❔ No Testing) | MoHist (❔ No Testing) |
 | -------------- | ------ | ----- | ------ | ------- | ---- | ---- |
+| 1.21.10 | ✅ | ✅ | ✅ | ❔ No Testing |
 | 1.21.9 | ✅ | ✅ | ✅ | ❔ No Testing |
 | 1.21.8 | ✅ | ✅ | ✅ | ❔ No Testing |
 | 1.21.7 | ✅ | ✅ | ✅ | ❔ No Testing |
