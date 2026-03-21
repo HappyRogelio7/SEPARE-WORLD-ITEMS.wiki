@@ -32,6 +32,25 @@ Translated plugin here: https://github.com/Happyuky7/SEPARE-WORLD-ITEMS/tree/mas
 - [API (BETA)](API)
 - [Troubleshooting](Troubleshooting)
 
+## Quick Start (2.0.0+)
+
+1. Install the plugin and start the server once.
+2. Open `plugins/SepareWorldItems/config.yml`.
+3. Configure `groups:` and `worlds:` to separate worlds.
+4. Choose a storage backend in `storage.type` (YAML recommended first).
+5. Restart the server.
+
+## Important notes
+
+- YAML and SQLite are the most stable.
+- MySQL/MariaDB/MongoDB/Redis are **BETA** in 2.0.0.
+- WorldGuard region switching is **BETA**. Test before production and keep backups.
+
+## Support / Bug reports
+
+- GitHub Issues: https://github.com/Happyuky7/SEPARE-WORLD-ITEMS/issues
+- Before reporting: include server type (Paper/Folia/etc), Minecraft version, plugin version, storage type, and full console logs.
+
 ## Dev Versions, BETA, ALPHA.
 
 [Download / Dev-Version (2.0.0-DEV-104) | RECODE AND NEW Versions](https://github.com/Happyuky7/SEPARE-WORLD-ITEMS/releases)
