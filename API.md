@@ -1,1 +1,1 @@
-[[text](https://github.com/Happyuky7/SEPARE-WORLD-ITEMS/tree/master/wiki/API)](https://github.com/Happyuky7/SEPARE-WORLD-ITEMS/tree/master/wiki/API)
+[https://github.com/Happyuky7/SEPARE-WORLD-ITEMS/tree/master/wiki/API](https://github.com/Happyuky7/SEPARE-WORLD-ITEMS/tree/master/wiki/API)
