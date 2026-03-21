@@ -19,6 +19,19 @@ Translated plugin here: https://github.com/Happyuky7/SEPARE-WORLD-ITEMS/tree/mas
 
 ---
 
+## Documentation (2.0.0+)
+
+- [Installation](Installation)
+- [Config](Config)
+- [Commands](Commands)
+- [Permissions](Permissions)
+- [Storage Backends](Storage-Backends)
+- [WorldGuard Regions](WorldGuard-Regions)
+- [Change Logs & Retention](Change-Logs)
+- [Migrations & Backups](Migrations-and-Backups)
+- [API (BETA)](API)
+- [Troubleshooting](Troubleshooting)
+
 ## Dev Versions, BETA, ALPHA.
 
 [Download / Dev-Version (2.0.0-DEV-104) | RECODE AND NEW Versions](https://github.com/Happyuky7/SEPARE-WORLD-ITEMS/releases)
