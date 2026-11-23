@@ -114,3 +114,75 @@ if (Bukkit.getPluginManager().getPlugin("SepareWorldItems") == null) {
   return;
 }
 ```
+
+---
+
+## Version 3 API (3.0.0-beta-1, BETA)
+
+One API for the Bukkit plugin **and** the mods: package `com.github.happyuky7.swi.api` (Java 8+, no platform dependency). Your code works the same on every platform; only the player type changes (`org.bukkit.entity.Player` or `ServerPlayer`).
+
+The older Bukkit-only API above (`com.github.happyuky7.separeWorldItems.api`) keeps working on the plugin.
+
+### Dependency
+
+Install the API into your local Maven repository:
+
+```bash
+git clone https://github.com/Happyuky7/SEPARE-WORLD-ITEMS.git
+cd SEPARE-WORLD-ITEMS/Code && ./gradlew :api:publishToMavenLocal
+```
+
+Gradle (Kotlin DSL):
+
+```kotlin
+repositories { mavenLocal() }
+dependencies {
+    compileOnly("com.github.happyuky7:separeworlditems-api:3.0.0-beta-1")
+    // Fabric mods: modCompileOnly(...) works too, the API has no Minecraft classes.
+}
+```
+
+Maven:
+
+```xml
+<dependency>
+    <groupId>com.github.happyuky7</groupId>
+    <artifactId>separeworlditems-api</artifactId>
+    <version>3.0.0-beta-1</version>
+    <scope>provided</scope>
+</dependency>
+```
+
+Do not install the API jar on a server. Declare the dependency so SepareWorldItems loads first: `depend: [SepareWorldItems]` (or `softdepend`) in `plugin.yml`, `"depends": {"separeworlditems": "*"}` (or `suggests`) in `fabric.mod.json`.
+
+### Usage
+
+```java
+SepareWorldItemsApi api = SepareWorldItems.get();          // or getIfLoaded() when optional
+
+// Events (always on the server thread)
+api.events().subscribe(GroupSwitchPreEvent.class, e -> {
+    if (e.to().group().equals("pvp") && isInCombat(e.playerUuid())) e.setCancelled(true); // keeps current items
+});
+api.events().subscribe(GroupSwitchPostEvent.class, e -> log(e.playerName() + " " + e.from() + " -> " + e.to()));
+
+// Where is a player?
+GroupContext ctx = api.groups().currentContext(player.getUniqueId());
+
+// Read saved data of any group (async, works with every storage backend)
+api.playerData().load(uuid, GroupContext.world("survival"))
+        .thenAccept(snapshot -> snapshot.ifPresent(s -> System.out.println(s.expLevel())));
+
+// Save your own data per group (mana, skills, backpacks...)
+api.sections().register(new DataSection<Player>() {          // ServerPlayer on mods
+    public String id() { return "myplugin:mana"; }
+    public Class<Player> playerType() { return Player.class; }
+    public void save(Player p, DataNode out) { out.set("value", Mana.get(p)); }
+    public void load(Player p, DataNode in) { Mana.set(p, in.getDouble("value", 0)); }
+    public void clear(Player p) { Mana.set(p, 0); }
+});
+```
+
+Server owners can toggle your section like the built-in ones: `settings.options.saves."myplugin:mana": false`.
+
+Events: `GroupSwitchPreEvent` (cancellable), `GroupSwitchPostEvent`, `PlayerDataLoadEvent`, `PlayerDataSaveEvent`.

@@ -1,5 +1,6 @@
 - [Home](Home)
 - [Installation](Installation)
+- [Mods (3.0.0 BETA)](Mods)
 - [Config](Config)
 - [Commands](Commands)
 - [Permissions](Permissions)

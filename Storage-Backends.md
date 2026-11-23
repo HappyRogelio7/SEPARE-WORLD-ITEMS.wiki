@@ -81,3 +81,11 @@ storage:
     uri: "redis://localhost:6379"
     key-prefix: "swi"
 ```
+
+## Version 3 (3.0.0-beta-1, BETA)
+
+- Same backends and keys on the plugin **and** the mods (drivers bundled in every jar).
+- Mods: YAML data and the SQLite file live in `<world save>/separeworlditems/`. Changing `storage.type` on a mod requires a restart and data is **not** migrated automatically.
+- Mods use the same SQL tables / MongoDB documents / Redis keys as the plugin, **but items are stored in a different format** (mods: SNBT, plugin: Bukkit).
+
+> **Do not share a database between a mod server and a plugin server.** The mod refuses to load plugin records instead of losing items.

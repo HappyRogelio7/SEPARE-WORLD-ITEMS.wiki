@@ -28,3 +28,14 @@ Some commands require confirmation to reduce accidents:
 4. Or cancel: `/swi cancel`
 
 See also: [Permissions](Permissions)
+
+## Version 3 (3.0.0-beta-1, BETA)
+
+- **Plugin:** same commands as above (`reload`, `backup`, `backupforce`, `migrate`, `confirm`, `cancel`).
+- **Mods (Fabric / NeoForge / Forge):** only these subcommands:
+  - `/swi` — version, loader, storage and groups
+  - `/swi group [player]` — show the current group of a player
+  - `/swi reload` — reload config + language
+  - `/swi backup` — create a manual backup zip
+
+The mods have no `migrate` / `backupforce` / `confirm` / `cancel`. See [Mods](Mods).

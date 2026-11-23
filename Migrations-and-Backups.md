@@ -41,3 +41,8 @@ storage:
 - `/swi migrate <from> <to> [overwrite]` (requires confirmation)
 
 Recommendation: always create a backup before migrating.
+
+## Version 3 mods (3.0.0-beta-1, BETA)
+
+- Backups: zip of `<world save>/separeworlditems/` + config in `<world save>/separeworlditems/backups/` (same `settings.backups` keys). Manual: `/swi backup`.
+- The mods have no migration: changing `storage.type` requires a restart and data is **not** migrated automatically.
